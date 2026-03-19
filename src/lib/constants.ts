@@ -1,6 +1,3 @@
-import { url } from "inspector";
-import { title } from "process";
-
 export const SITE = {
   name: "Bianca Gjokaj",
   title: "Software Engineer",
